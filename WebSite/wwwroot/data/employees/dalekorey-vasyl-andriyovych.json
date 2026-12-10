@@ -1,0 +1,22 @@
+{
+  "ProfileUrl": "https://electronics.lnu.edu.ua/employee/dalekorey-vasyl-andriyovych/",
+  "Slug": "dalekorey-vasyl-andriyovych",
+  "FullName": "Далекорей Василь Андрійович",
+  "PhotoUrl": "https://electronics.lnu.edu.ua/wp-content/uploads/db691da7-c73b-4c79-b158-02126dbe3993-125x150.jpg",
+  "PositionText": "аспірант кафедри оптоелектроніки та інформаційних технологій",
+  "DepartmentUrl": "https://electronics.lnu.edu.ua/department/optoelectronics-2/",
+  "Email": "vasyl.dalekorei@lnu.edu.ua",
+  "Profiles": {},
+  "ResearchInterests": "Нейронні мережі, машинне навчання, веб-розробка, бази даних.",
+  "Courses": [],
+  "Sections": [
+    {
+      "Title": "Наукові інтереси",
+      "Html": "<p>Нейронні мережі, машинне навчання, веб-розробка, бази даних.</p>"
+    },
+    {
+      "Title": "Біографія",
+      "Html": "<p>Дата народження: 21 жовтня 2001 р.</p>\n<p>Закінчив магістратуру в Ужгородському національному університеті за спеціальністю “Комп’ютерна інженерія”.</p>"
+    }
+  ]
+}
