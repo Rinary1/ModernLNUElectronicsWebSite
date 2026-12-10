@@ -174,15 +174,15 @@
     "Lecturers": []
   },
   {
-    "Slug": "inozemna-mova",
-    "Title": "Іноземна мова",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/inozemna-mova/",
-    "Lecturers": []
-  },
-  {
     "Slug": "inozemna-mova-2",
     "Title": "Іноземна мова",
     "SourceUrl": "https://electronics.lnu.edu.ua/course/inozemna-mova-2/",
+    "Lecturers": []
+  },
+  {
+    "Slug": "inozemna-mova",
+    "Title": "Іноземна мова",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/inozemna-mova/",
     "Lecturers": []
   },
   {
@@ -248,15 +248,15 @@
     ]
   },
   {
-    "Slug": "istoriia-ukrainy",
-    "Title": "Історія України",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/istoriia-ukrainy/",
-    "Lecturers": []
-  },
-  {
     "Slug": "istoriia-ukrainy-3",
     "Title": "Історія України",
     "SourceUrl": "https://electronics.lnu.edu.ua/course/istoriia-ukrainy-3/",
+    "Lecturers": []
+  },
+  {
+    "Slug": "istoriia-ukrainy",
+    "Title": "Історія України",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/istoriia-ukrainy/",
     "Lecturers": []
   },
   {
@@ -266,15 +266,9 @@
     "Lecturers": []
   },
   {
-    "Slug": "istoriia-ukrainskoi-kultury-2",
+    "Slug": "istoriia-ukrainskoi-kultury",
     "Title": "Історія Української культури",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/istoriia-ukrainskoi-kultury-2/",
-    "Lecturers": []
-  },
-  {
-    "Slug": "istoriia-ukrainskoi-kultury-4",
-    "Title": "Історія Української культури",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/istoriia-ukrainskoi-kultury-4/",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/istoriia-ukrainskoi-kultury/",
     "Lecturers": []
   },
   {
@@ -284,9 +278,15 @@
     "Lecturers": []
   },
   {
-    "Slug": "istoriia-ukrainskoi-kultury",
+    "Slug": "istoriia-ukrainskoi-kultury-4",
     "Title": "Історія Української культури",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/istoriia-ukrainskoi-kultury/",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/istoriia-ukrainskoi-kultury-4/",
+    "Lecturers": []
+  },
+  {
+    "Slug": "istoriia-ukrainskoi-kultury-2",
+    "Title": "Історія Української культури",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/istoriia-ukrainskoi-kultury-2/",
     "Lecturers": []
   },
   {
@@ -743,15 +743,15 @@
     "Lecturers": []
   },
   {
-    "Slug": "bezpeka-zhyttiediialnosti-ta-okhorona-pratsi",
-    "Title": "Безпека життєдіяльності та охорона праці",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/bezpeka-zhyttiediialnosti-ta-okhorona-pratsi/",
-    "Lecturers": []
-  },
-  {
     "Slug": "bezpeka-zhyttiediialnosti-ta-okhorona-pratsi-2",
     "Title": "Безпека життєдіяльності та охорона праці",
     "SourceUrl": "https://electronics.lnu.edu.ua/course/bezpeka-zhyttiediialnosti-ta-okhorona-pratsi-2/",
+    "Lecturers": []
+  },
+  {
+    "Slug": "bezpeka-zhyttiediialnosti-ta-okhorona-pratsi",
+    "Title": "Безпека життєдіяльності та охорона праці",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/bezpeka-zhyttiediialnosti-ta-okhorona-pratsi/",
     "Lecturers": []
   },
   {
@@ -1007,15 +1007,15 @@
     "Lecturers": []
   },
   {
-    "Slug": "vyrobnycha-praktyka",
-    "Title": "Виробнича практика",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/vyrobnycha-praktyka/",
-    "Lecturers": []
-  },
-  {
     "Slug": "vyrobnycha-praktyka-2",
     "Title": "Виробнича практика",
     "SourceUrl": "https://electronics.lnu.edu.ua/course/vyrobnycha-praktyka-2/",
+    "Lecturers": []
+  },
+  {
+    "Slug": "vyrobnycha-praktyka",
+    "Title": "Виробнича практика",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/vyrobnycha-praktyka/",
     "Lecturers": []
   },
   {
@@ -4068,15 +4068,9 @@
     "Lecturers": []
   },
   {
-    "Slug": "ukrainska-mova-za-profesiynym-spriamuvanniam-2",
+    "Slug": "ukrainska-mova-za-profesiynym-spriamuvanniam-4",
     "Title": "Українська мова (за професійним спрямуванням)",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/ukrainska-mova-za-profesiynym-spriamuvanniam-2/",
-    "Lecturers": []
-  },
-  {
-    "Slug": "ukrainska-mova-za-profesiynym-spriamuvanniam-3",
-    "Title": "Українська мова (за професійним спрямуванням)",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/ukrainska-mova-za-profesiynym-spriamuvanniam-3/",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/ukrainska-mova-za-profesiynym-spriamuvanniam-4/",
     "Lecturers": []
   },
   {
@@ -4086,9 +4080,15 @@
     "Lecturers": []
   },
   {
-    "Slug": "ukrainska-mova-za-profesiynym-spriamuvanniam-4",
+    "Slug": "ukrainska-mova-za-profesiynym-spriamuvanniam-2",
     "Title": "Українська мова (за професійним спрямуванням)",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/ukrainska-mova-za-profesiynym-spriamuvanniam-4/",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/ukrainska-mova-za-profesiynym-spriamuvanniam-2/",
+    "Lecturers": []
+  },
+  {
+    "Slug": "ukrainska-mova-za-profesiynym-spriamuvanniam-3",
+    "Title": "Українська мова (за професійним спрямуванням)",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/ukrainska-mova-za-profesiynym-spriamuvanniam-3/",
     "Lecturers": []
   },
   {
@@ -4223,9 +4223,9 @@
     "Lecturers": []
   },
   {
-    "Slug": "filosofiia",
+    "Slug": "filosofiia-2",
     "Title": "Філософія",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/filosofiia/",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/filosofiia-2/",
     "Lecturers": []
   },
   {
@@ -4235,9 +4235,9 @@
     "Lecturers": []
   },
   {
-    "Slug": "filosofiia-2",
+    "Slug": "filosofiia",
     "Title": "Філософія",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/filosofiia-2/",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/filosofiia/",
     "Lecturers": []
   },
   {
@@ -4346,9 +4346,9 @@
     "Lecturers": []
   },
   {
-    "Slug": "khmarnyy-komp-iutynh-vpk",
+    "Slug": "khmarnyy-komp-iutynh-vpk-2",
     "Title": "Хмарний комп’ютинг (ВПК)",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/khmarnyy-komp-iutynh-vpk/",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/khmarnyy-komp-iutynh-vpk-2/",
     "Lecturers": [
       {
         "Name": "ЛЯШКЕВИЧ Василь Яремович",
@@ -4357,9 +4357,9 @@
     ]
   },
   {
-    "Slug": "khmarnyy-komp-iutynh-vpk-2",
+    "Slug": "khmarnyy-komp-iutynh-vpk",
     "Title": "Хмарний комп’ютинг (ВПК)",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/khmarnyy-komp-iutynh-vpk-2/",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/khmarnyy-komp-iutynh-vpk/",
     "Lecturers": [
       {
         "Name": "ЛЯШКЕВИЧ Василь Яремович",
