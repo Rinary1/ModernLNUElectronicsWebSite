@@ -266,9 +266,9 @@
     "Lecturers": []
   },
   {
-    "Slug": "istoriia-ukrainskoi-kultury",
+    "Slug": "istoriia-ukrainskoi-kultury-4",
     "Title": "Історія Української культури",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/istoriia-ukrainskoi-kultury/",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/istoriia-ukrainskoi-kultury-4/",
     "Lecturers": []
   },
   {
@@ -278,15 +278,15 @@
     "Lecturers": []
   },
   {
-    "Slug": "istoriia-ukrainskoi-kultury-4",
-    "Title": "Історія Української культури",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/istoriia-ukrainskoi-kultury-4/",
-    "Lecturers": []
-  },
-  {
     "Slug": "istoriia-ukrainskoi-kultury-2",
     "Title": "Історія Української культури",
     "SourceUrl": "https://electronics.lnu.edu.ua/course/istoriia-ukrainskoi-kultury-2/",
+    "Lecturers": []
+  },
+  {
+    "Slug": "istoriia-ukrainskoi-kultury",
+    "Title": "Історія Української культури",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/istoriia-ukrainskoi-kultury/",
     "Lecturers": []
   },
   {
@@ -743,9 +743,9 @@
     "Lecturers": []
   },
   {
-    "Slug": "bezpeka-zhyttiediialnosti-ta-okhorona-pratsi-2",
+    "Slug": "bezpeka-zhyttiediialnosti-ta-okhorona-pratsi-3",
     "Title": "Безпека життєдіяльності та охорона праці",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/bezpeka-zhyttiediialnosti-ta-okhorona-pratsi-2/",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/bezpeka-zhyttiediialnosti-ta-okhorona-pratsi-3/",
     "Lecturers": []
   },
   {
@@ -755,9 +755,9 @@
     "Lecturers": []
   },
   {
-    "Slug": "bezpeka-zhyttiediialnosti-ta-okhorona-pratsi-3",
+    "Slug": "bezpeka-zhyttiediialnosti-ta-okhorona-pratsi-2",
     "Title": "Безпека життєдіяльності та охорона праці",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/bezpeka-zhyttiediialnosti-ta-okhorona-pratsi-3/",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/bezpeka-zhyttiediialnosti-ta-okhorona-pratsi-2/",
     "Lecturers": []
   },
   {
@@ -1984,9 +1984,9 @@
     "Lecturers": []
   },
   {
-    "Slug": "metody-ta-tekhnolohii-mashynnoho-navchannia-vpk",
+    "Slug": "metody-ta-tekhnolohii-mashynnoho-navchannia-vpk-2",
     "Title": "Методи та технології машинного навчання (ВПК)",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/metody-ta-tekhnolohii-mashynnoho-navchannia-vpk/",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/metody-ta-tekhnolohii-mashynnoho-navchannia-vpk-2/",
     "Lecturers": [
       {
         "Name": "ЛЯШКЕВИЧ Василь Яремович",
@@ -1995,9 +1995,9 @@
     ]
   },
   {
-    "Slug": "metody-ta-tekhnolohii-mashynnoho-navchannia-vpk-2",
+    "Slug": "metody-ta-tekhnolohii-mashynnoho-navchannia-vpk",
     "Title": "Методи та технології машинного навчання (ВПК)",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/metody-ta-tekhnolohii-mashynnoho-navchannia-vpk-2/",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/metody-ta-tekhnolohii-mashynnoho-navchannia-vpk/",
     "Lecturers": [
       {
         "Name": "ЛЯШКЕВИЧ Василь Яремович",
@@ -3220,15 +3220,15 @@
     ]
   },
   {
-    "Slug": "proektuvannia-system-avtomatyzatsii-176",
-    "Title": "Проектування систем автоматизації 176",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/proektuvannia-system-avtomatyzatsii-176/",
-    "Lecturers": []
-  },
-  {
     "Slug": "proektuvannia-system-avtomatyzatsii-176-2",
     "Title": "Проектування систем автоматизації 176",
     "SourceUrl": "https://electronics.lnu.edu.ua/course/proektuvannia-system-avtomatyzatsii-176-2/",
+    "Lecturers": []
+  },
+  {
+    "Slug": "proektuvannia-system-avtomatyzatsii-176",
+    "Title": "Проектування систем автоматизації 176",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/proektuvannia-system-avtomatyzatsii-176/",
     "Lecturers": []
   },
   {
@@ -4068,27 +4068,27 @@
     "Lecturers": []
   },
   {
-    "Slug": "ukrainska-mova-za-profesiynym-spriamuvanniam-4",
-    "Title": "Українська мова (за професійним спрямуванням)",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/ukrainska-mova-za-profesiynym-spriamuvanniam-4/",
-    "Lecturers": []
-  },
-  {
     "Slug": "ukrainska-mova-za-profesiynym-spriamuvanniam",
     "Title": "Українська мова (за професійним спрямуванням)",
     "SourceUrl": "https://electronics.lnu.edu.ua/course/ukrainska-mova-za-profesiynym-spriamuvanniam/",
     "Lecturers": []
   },
   {
-    "Slug": "ukrainska-mova-za-profesiynym-spriamuvanniam-2",
-    "Title": "Українська мова (за професійним спрямуванням)",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/ukrainska-mova-za-profesiynym-spriamuvanniam-2/",
-    "Lecturers": []
-  },
-  {
     "Slug": "ukrainska-mova-za-profesiynym-spriamuvanniam-3",
     "Title": "Українська мова (за професійним спрямуванням)",
     "SourceUrl": "https://electronics.lnu.edu.ua/course/ukrainska-mova-za-profesiynym-spriamuvanniam-3/",
+    "Lecturers": []
+  },
+  {
+    "Slug": "ukrainska-mova-za-profesiynym-spriamuvanniam-4",
+    "Title": "Українська мова (за професійним спрямуванням)",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/ukrainska-mova-za-profesiynym-spriamuvanniam-4/",
+    "Lecturers": []
+  },
+  {
+    "Slug": "ukrainska-mova-za-profesiynym-spriamuvanniam-2",
+    "Title": "Українська мова (за професійним спрямуванням)",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/ukrainska-mova-za-profesiynym-spriamuvanniam-2/",
     "Lecturers": []
   },
   {
@@ -4223,6 +4223,12 @@
     "Lecturers": []
   },
   {
+    "Slug": "filosofiia",
+    "Title": "Філософія",
+    "SourceUrl": "https://electronics.lnu.edu.ua/course/filosofiia/",
+    "Lecturers": []
+  },
+  {
     "Slug": "filosofiia-2",
     "Title": "Філософія",
     "SourceUrl": "https://electronics.lnu.edu.ua/course/filosofiia-2/",
@@ -4232,12 +4238,6 @@
     "Slug": "filosofiia-3",
     "Title": "Філософія",
     "SourceUrl": "https://electronics.lnu.edu.ua/course/filosofiia-3/",
-    "Lecturers": []
-  },
-  {
-    "Slug": "filosofiia",
-    "Title": "Філософія",
-    "SourceUrl": "https://electronics.lnu.edu.ua/course/filosofiia/",
     "Lecturers": []
   },
   {
